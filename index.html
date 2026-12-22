@@ -44,6 +44,7 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
 @media(max-width:590px){.shell{padding:13px 13px 18px}.hero{align-items:flex-start;flex-direction:column;padding:23px;gap:19px;border-radius:19px}.players{align-self:flex-start}.initial{width:43px;height:43px}.player{min-width:49px;font-size:12px}.games{margin-top:16px;grid-template-columns:1fr;gap:15px}.game{border-radius:16px}.art{height:clamp(145px,45vw,220px)}.copy{padding:15px;gap:8px}.desc{min-height:0;font-size:16px}h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.game{transition:none}.game:hover,.game:active{transform:none}}
 </style>
+<link rel="stylesheet" href="flip-seven-art.css">
 </head>
 <body>
 <main class="shell">
@@ -76,9 +77,9 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
       <div class="art" aria-hidden="true"><span class="fallback">♠</span><div class="cover"></div><img class="peary" src="peary.jpg" alt="" width="76" height="76"></div>
       <div class="copy"><h2>Peary’s Poker Palace</h2><p class="desc">Pull up a chair for Texas Hold’em with play chips only.</p></div>
     </a>
-    <a class="game mech" href="https://margus-mech-command.onrender.com/" style="--accent:#31569c;--tint:#6790cf;--x:100%;--y:100%" aria-label="Play Mech Command">
-      <div class="art" aria-hidden="true"><span class="fallback">✦</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Mech Command</h2><p class="desc">Choose your mech and outmaneuver the other two pilots.</p></div>
+    <a class="game flipseven" href="https://margus-flip-7.onrender.com/" style="--accent:#a17c35;--tint:#173e36" aria-label="Play Margus Flip Seven Showdown">
+      <div class="art" aria-hidden="true"><div class="flip-cast"><div class="flip-portrait" style="--portrait:0%"></div><div class="flip-portrait"></div><div class="flip-portrait"></div><div class="flip-portrait"></div></div></div>
+      <div class="copy"><h2>Margus Flip Seven Showdown</h2><p class="desc">Flip cards, press your luck, and see what Miss Fortune has to say.</p></div>
     </a>
   </section>
   <footer>Games hosted on Render may take a moment to start after being idle.</footer>
