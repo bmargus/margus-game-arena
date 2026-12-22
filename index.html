@@ -37,14 +37,11 @@ body{margin:0;min-height:100vh;background:linear-gradient(145deg,#f8f3e8 5%,#f7f
 .copy{display:flex;flex-direction:column;flex:1;padding:16px 17px 17px;gap:9px}
 h2{font-size:clamp(20px,2.05vw,26px);line-height:1.12;letter-spacing:-.036em;margin:0;font-weight:850;color:#172c4e}
 .desc{margin:0;color:#526177;font-size:15px;line-height:1.4;flex:1;min-height:2.8em}
-.play{display:flex;align-items:center;justify-content:center;gap:9px;border-radius:11px;min-height:51px;padding:11px 12px;background:var(--accent);color:white;text-align:center;font-weight:800;font-size:16px;line-height:1.15;box-shadow:0 3px 0 #14274232}
-.play::after{content:"›";font-size:26px;font-weight:600;line-height:.6}
-.game:hover .play{filter:brightness(1.07)}
 .peary{position:absolute;z-index:1;width:76px;height:76px;right:10px;bottom:10px;object-fit:cover;object-position:50% 42%;border-radius:50%;border:3px solid #f6da9b;box-shadow:0 4px 12px #0008;background:#fff7e8}
 footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-height:1.5}
 @media(max-width:1090px){.shell{padding:20px 22px}.games{gap:16px}.copy{padding:14px 14px 15px}.hero{padding:24px 26px}h2{font-size:23px}}
 @media(max-width:850px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.art{height:clamp(150px,22vw,205px)}.hero{gap:16px}.hero h1{font-size:clamp(30px,5.3vw,48px)}}
-@media(max-width:590px){.shell{padding:13px 13px 18px}.hero{align-items:flex-start;flex-direction:column;padding:23px;gap:19px;border-radius:19px}.players{align-self:flex-start}.initial{width:43px;height:43px}.player{min-width:49px;font-size:12px}.games{margin-top:16px;grid-template-columns:1fr;gap:15px}.game{border-radius:16px}.art{height:clamp(145px,45vw,220px)}.copy{padding:15px;gap:8px}.desc{min-height:0;font-size:16px}.play{min-height:55px;font-size:17px}h2{font-size:25px}}
+@media(max-width:590px){.shell{padding:13px 13px 18px}.hero{align-items:flex-start;flex-direction:column;padding:23px;gap:19px;border-radius:19px}.players{align-self:flex-start}.initial{width:43px;height:43px}.player{min-width:49px;font-size:12px}.games{margin-top:16px;grid-template-columns:1fr;gap:15px}.game{border-radius:16px}.art{height:clamp(145px,45vw,220px)}.copy{padding:15px;gap:8px}.desc{min-height:0;font-size:16px}h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.game{transition:none}.game:hover,.game:active{transform:none}}
 </style>
 </head>
@@ -61,27 +58,27 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
   <section class="games" aria-label="Choose a multiplayer game">
     <a class="game stop" href="https://cant-stop-brad.onrender.com/" style="--accent:#9a5a05;--tint:#f0bb50;--x:0%;--y:0%" aria-label="Play Can’t Stop!">
       <div class="art" aria-hidden="true"><span class="fallback">⚃</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Men Can’t Stop!</h2><p class="desc">Climb the columns, press your luck, and consult Professor Odds.</p><span class="play" aria-hidden="true">Play Can’t Stop!</span></div>
+      <div class="copy"><h2>Margus Men Can’t Stop!</h2><p class="desc">Climb the columns, press your luck, and consult Professor Odds.</p></div>
     </a>
     <a class="game golf" href="https://margus-golf.onrender.com/" style="--accent:#32633d;--tint:#bfce80" aria-label="Play Margus Golf">
       <div class="art" aria-hidden="true"><span class="fallback">♣</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Golf</h2><p class="desc">Flip three cards, make matching sets, and keep your score low.</p><span class="play" aria-hidden="true">Play Margus Golf</span></div>
+      <div class="copy"><h2>Margus Golf</h2><p class="desc">Flip three cards, make matching sets, and keep your score low.</p></div>
     </a>
     <a class="game yahtzee" href="https://margus-yahtzee.onrender.com/" style="--accent:#654098;--tint:#9467d5;--x:0%;--y:50%" aria-label="Play Yahtzee">
       <div class="art" aria-hidden="true"><span class="fallback">⚄</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Yahtzee</h2><p class="desc">Five dice, thirteen rounds, and one winning scorecard.</p><span class="play" aria-hidden="true">Play Yahtzee</span></div>
+      <div class="copy"><h2>Margus Yahtzee</h2><p class="desc">Five dice, thirteen rounds, and one winning scorecard.</p></div>
     </a>
     <a class="game battleship" href="https://margus-battleship.onrender.com/" style="--accent:#096780;--tint:#37bfc7;--x:100%;--y:50%" aria-label="Play Battleship">
       <div class="art" aria-hidden="true"><span class="fallback">⚓</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Battleship</h2><p class="desc">Three fleets, tropical waters, and plenty of trouble.</p><span class="play" aria-hidden="true">Play Battleship</span></div>
+      <div class="copy"><h2>Margus Battleship</h2><p class="desc">Three fleets, tropical waters, and plenty of trouble.</p></div>
     </a>
     <a class="game poker" href="https://pearys-poker-palace.onrender.com/" style="--accent:#197044;--tint:#54aa7f;--x:0%;--y:100%" aria-label="Play Poker">
       <div class="art" aria-hidden="true"><span class="fallback">♠</span><div class="cover"></div><img class="peary" src="peary.jpg" alt="" width="76" height="76"></div>
-      <div class="copy"><h2>Peary’s Poker Palace</h2><p class="desc">Pull up a chair for Texas Hold’em with play chips only.</p><span class="play" aria-hidden="true">Play Poker</span></div>
+      <div class="copy"><h2>Peary’s Poker Palace</h2><p class="desc">Pull up a chair for Texas Hold’em with play chips only.</p></div>
     </a>
     <a class="game mech" href="https://margus-mech-command.onrender.com/" style="--accent:#31569c;--tint:#6790cf;--x:100%;--y:100%" aria-label="Play Mech Command">
       <div class="art" aria-hidden="true"><span class="fallback">✦</span><div class="cover"></div></div>
-      <div class="copy"><h2>Margus Mech Command</h2><p class="desc">Choose your mech and outmaneuver the other two pilots.</p><span class="play" aria-hidden="true">Play Mech Command</span></div>
+      <div class="copy"><h2>Margus Mech Command</h2><p class="desc">Choose your mech and outmaneuver the other two pilots.</p></div>
     </a>
   </section>
   <footer>Games hosted on Render may take a moment to start after being idle.</footer>
