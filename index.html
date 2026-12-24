@@ -34,6 +34,7 @@ body{margin:0;min-height:100vh;background:linear-gradient(145deg,#f8f3e8 5%,#f7f
 .fallback{font-size:68px;color:white;line-height:1;text-shadow:0 4px 8px #0005}
 .cover{position:absolute;width:100%;aspect-ratio:3/2;left:0;top:50%;transform:translateY(-50%);background-image:url("arcade-art.webp");background-size:200% 300%;background-position:var(--x) var(--y);background-repeat:no-repeat}
 .golf .cover{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;background-image:url("margus-golf.webp");background-size:cover;background-position:center 39%}
+.showdown .cover{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;background-image:url("island-showdown.webp");background-size:cover;background-position:center}
 .copy{display:flex;flex-direction:column;flex:1;padding:16px 17px 17px;gap:9px}
 h2{font-size:clamp(20px,2.05vw,26px);line-height:1.12;letter-spacing:-.036em;margin:0;font-weight:850;color:#172c4e}
 .desc{margin:0;color:#526177;font-size:15px;line-height:1.4;flex:1;min-height:2.8em}
@@ -80,6 +81,10 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
     <a class="game flipseven" href="https://margus-flip-7.onrender.com/" style="--accent:#a17c35;--tint:#173e36" aria-label="Play Margus Flip Seven Showdown">
       <div class="art" aria-hidden="true"><div class="flip-cast"><div class="flip-portrait" style="--portrait:0%"></div><div class="flip-portrait"></div><div class="flip-portrait"></div><div class="flip-portrait"></div></div></div>
       <div class="copy"><h2>Margus Flip Seven Showdown</h2><p class="desc">Flip cards, press your luck, and see what Miss Fortune has to say.</p></div>
+    </a>
+    <a class="game showdown" href="https://margus-island-showdown.onrender.com/" style="--accent:#077f8a;--tint:#36c9bb" aria-label="Play Margus Island Showdown">
+      <div class="art" aria-hidden="true"><span class="fallback">✦</span><div class="cover"></div></div>
+      <div class="copy"><h2>Margus Island Showdown</h2><p class="desc">Explore a 3D tropical island and outplay each other in a family laser-tag battle.</p></div>
     </a>
   </section>
   <footer>Games may take a moment to start after being idle.</footer>
