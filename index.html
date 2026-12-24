@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#172c4e">
-<meta name="description" content="The Margus family’s multiplayer game arcade. Choose a game and play together.">
+<meta name="description" content="The Margus family’s game arcade. Choose a game and play together or build your own island.">
 <title>Margus Game Arena</title>
 <style>
 :root{
@@ -34,6 +34,7 @@ body{margin:0;min-height:100vh;background:linear-gradient(145deg,#f8f3e8 5%,#f7f
 .fallback{font-size:68px;color:white;line-height:1;text-shadow:0 4px 8px #0005}
 .cover{position:absolute;width:100%;aspect-ratio:3/2;left:0;top:50%;transform:translateY(-50%);background-image:url("arcade-art.webp");background-size:200% 300%;background-position:var(--x) var(--y);background-repeat:no-repeat}
 .golf .cover{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;background-image:url("margus-golf.webp");background-size:cover;background-position:center 39%}
+.tycoon .cover{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;background-image:url("island-tycoon.webp");background-size:cover;background-position:center 38%}
 .showdown .cover{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;background-image:url("island-showdown.webp");background-size:cover;background-position:center}
 .copy{display:flex;flex-direction:column;flex:1;padding:16px 17px 17px;gap:9px}
 h2{font-size:clamp(20px,2.05vw,26px);line-height:1.12;letter-spacing:-.036em;margin:0;font-weight:850;color:#172c4e}
@@ -57,7 +58,7 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
       <div class="player"><span class="initial" aria-hidden="true">Q</span>Quinn</div>
     </div>
   </header>
-  <section class="games" aria-label="Choose a multiplayer game">
+  <section class="games" aria-label="Choose a game">
     <a class="game stop" href="https://cant-stop-brad.onrender.com/" style="--accent:#9a5a05;--tint:#f0bb50;--x:0%;--y:0%" aria-label="Play Can’t Stop!">
       <div class="art" aria-hidden="true"><span class="fallback">⚃</span><div class="cover"></div></div>
       <div class="copy"><h2>Margus Men Can’t Stop!</h2><p class="desc">Climb the columns, press your luck, and consult Professor Odds.</p></div>
@@ -85,6 +86,10 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
     <a class="game showdown" href="https://margus-island-showdown.onrender.com/" style="--accent:#077f8a;--tint:#36c9bb" aria-label="Play Margus Island Showdown">
       <div class="art" aria-hidden="true"><span class="fallback">✦</span><div class="cover"></div></div>
       <div class="copy"><h2>Margus Island Showdown</h2><p class="desc">Explore a 3D tropical island and outplay each other in a family laser-tag battle.</p></div>
+    </a>
+    <a class="game tycoon" href="https://margus-island-tycoon.onrender.com/" style="--accent:#208073;--tint:#65c7bb" aria-label="Play Margus Island Tycoon (single-player)">
+      <div class="art" aria-hidden="true"><span class="fallback">🏝️</span><div class="cover"></div></div>
+      <div class="copy"><h2>Margus Island Tycoon</h2><p class="desc">Build and manage your own tropical island resort in a single-player business simulation.</p></div>
     </a>
   </section>
   <footer>Games may take a moment to start after being idle.</footer>
