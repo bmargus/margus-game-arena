@@ -21,10 +21,6 @@ body{margin:0;min-height:100vh;background:linear-gradient(145deg,#f8f3e8 5%,#f7f
 .hero h1{font-size:clamp(34px,4.2vw,58px);line-height:1.02;letter-spacing:-.045em;font-weight:850;margin:0 0 10px}
 .hero h1 span{color:#ffd37c}
 .hero p{font-size:clamp(16px,2vw,20px);line-height:1.35;color:#dce5f2;margin:0}
-.players{display:flex;gap:10px;align-self:center;align-items:center;flex-shrink:0}
-.player{display:grid;justify-items:center;gap:5px;color:#f9f7ed;font-weight:700;font-size:13px;min-width:56px}
-.initial{--seat:#236bc1;display:grid;place-items:center;width:49px;height:49px;border-radius:50%;font-size:23px;font-weight:850;background:var(--seat);color:white;border:2px solid #ffffff80;box-shadow:0 4px 0 #081c37a0;line-height:1}
-.player:nth-child(2) .initial{--seat:#bd3a43}.player:nth-child(3) .initial{--seat:#21885e}
 .games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;margin:22px 0 0}
 .game{--accent:#325a9d;--tint:#8cb1e0;position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:19px;background:white;border:1px solid #d6dce3;box-shadow:0 6px 16px #172c4e13;color:var(--ink);text-decoration:none;transition:transform .18s,box-shadow .18s,border-color .18s;touch-action:manipulation;-webkit-tap-highlight-color:#ffd37c55}
 .game:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 13px 24px #172c4e25}
@@ -50,7 +46,7 @@ h2{font-size:clamp(20px,2.05vw,26px);line-height:1.12;letter-spacing:-.036em;mar
 footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-height:1.5}
 @media(max-width:1090px){.shell{padding:20px 22px}.games{gap:16px}.copy{padding:14px 14px 15px}.hero{padding:24px 26px}h2{font-size:23px}}
 @media(max-width:850px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.art{height:clamp(150px,22vw,205px)}.hero{gap:16px}.hero h1{font-size:clamp(30px,5.3vw,48px)}}
-@media(max-width:590px){.shell{padding:13px 13px 18px}.hero{align-items:flex-start;flex-direction:column;padding:23px;gap:19px;border-radius:19px}.players{align-self:flex-start}.initial{width:43px;height:43px}.player{min-width:49px;font-size:12px}.games{margin-top:16px;grid-template-columns:1fr;gap:15px}.game{border-radius:16px}.art{height:clamp(145px,45vw,220px)}.copy{padding:15px;gap:8px}.desc{min-height:0;font-size:16px}h2{font-size:25px}}
+@media(max-width:590px){.shell{padding:13px 13px 18px}.hero{padding:23px;border-radius:19px}.games{margin-top:16px;grid-template-columns:1fr;gap:15px}.game{border-radius:16px}.art{height:clamp(145px,45vw,220px)}.copy{padding:15px;gap:8px}.desc{min-height:0;font-size:16px}h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.game{transition:none}.game:hover,.game:active{transform:none}}
 </style>
 <link rel="stylesheet" href="flip-seven-art.css">
@@ -59,11 +55,6 @@ footer{text-align:center;margin:21px auto 2px;color:#647087;font-size:13px;line-
 <main class="shell">
   <header class="hero">
     <div><h1>Margus <span>Game Arena</span></h1><p>Choose a game. Let the family competition begin!</p></div>
-    <div class="players" aria-label="Brad, Jarrett and Quinn">
-      <div class="player"><span class="initial" aria-hidden="true">B</span>Brad</div>
-      <div class="player"><span class="initial" aria-hidden="true">J</span>Jarrett</div>
-      <div class="player"><span class="initial" aria-hidden="true">Q</span>Quinn</div>
-    </div>
   </header>
   <section class="games" aria-label="Choose a game">
     <a class="game stop" href="https://cant-stop-brad.onrender.com/" style="--accent:#9a5a05;--tint:#f0bb50;--x:0%;--y:0%" aria-label="Play Can’t Stop!">
